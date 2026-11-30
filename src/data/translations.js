@@ -149,14 +149,14 @@ export const translations = {
         {
           id: "wct",
           name: "Warehouse Control Tower (Heidelberg DC Simulation)",
-          statusBadge: "IN PROGRESS • PHASE 3 (SQL)",
+          statusBadge: "IN PROGRESS • PHASE 4 (POWER BI)",
           shortDescription:
             "End-to-end Medallion (Bronze/Silver/Gold) warehouse analytics simulation of a 3-hall distribution center in Heidelberg (24,180 storage locations, 37,500 ABB-referenced SKUs, and 200,000 annual shipments).",
           description: [
             "Warehouse & Process Modeling (Completed): Modeled a realistic 3-hall distribution center with 24,180 storage positions (high racks, low pallet storage, vertical lifts) covering the full Order → Picking → Packing → Shipping flow.",
             "Synthetic Data Engine in Python (Completed): Generated and validated 800K+ operational records scaled to 200,000 annual shipments (435K+ picking operations, 37,500 products based on public ABB master data dimensions & weights, 98.5% on-time delivery rate).",
-            "Medallion Pipeline in PostgreSQL (In Progress — Phase 3): Injecting controlled data-quality issues into the Bronze layer and engineering SQL transformations, referential integrity checks, and Star Schema models for Silver and Gold layers.",
-            "Upcoming Milestones (Phases 4–6): Building the Power BI Warehouse Control Tower (DAX KPIs & bottleneck analysis), migrating to Microsoft Fabric Lakehouse, and adding AI/ML demand forecasting & slotting optimization.",
+            "Medallion SQL Pipeline in PostgreSQL (Completed): Automated Bronze ingestion & validation, Silver data-cleaning transformations, and Gold Star Schema analytics tables (dim_calendar, dim_customers, dim_products & fire safety) via run_sql_pipeline.ps1.",
+            "Power BI Control Tower & Next Milestones (In Progress — Phase 4): Building the interactive Power BI semantic model, DAX KPIs & bottleneck analysis with a custom dark theme, followed by Microsoft Fabric Lakehouse migration.",
           ],
           technologies: [
             "Python",
@@ -409,14 +409,14 @@ export const translations = {
         {
           id: "wct",
           name: "Warehouse Control Tower (Logistikzentrum Heidelberg)",
-          statusBadge: "IN ARBEIT • PHASE 3 (SQL)",
+          statusBadge: "IN ARBEIT • PHASE 4 (POWER BI)",
           shortDescription:
             "End-to-End Medallion-Lageranalyse (Bronze/Silver/Gold) eines 3-Hallen-Distributionszentrums in Heidelberg (24.180 Lagerplätze, 37.500 Artikel auf ABB-Stammdatenbasis und 200.000 Sendungen pro Jahr).",
           description: [
             "Lager- & Prozessmodellierung (Abgeschlossen): Modellierung eines realistischen 3-Hallen-Logistikzentrums mit 24.180 Lagerplätzen (Hochregale, Palettenlager, Vertikallifte) entlang des gesamten Prozesses Order → Picking → Packing → Shipping.",
             "Synthetischer Datengenerator in Python (Abgeschlossen): Generierung und Validierung von über 800.000 Betriebsdatensätzen skaliert auf 200.000 jährliche Sendungen (435.000+ Kommissionierungen, 37.500 Produkte auf Basis öffentlicher ABB-Artikelstammdaten, 98,5 % Liefertreue).",
-            "Medallion-Pipeline in PostgreSQL (In Arbeit — Phase 3): Simulation realer Datenqualitätsprobleme im Bronze-Layer sowie SQL-Transformationen, Datenbereinigung und Star-Schema-Modellierung für Silver- und Gold-Layer.",
-            "Nächste Meilensteine (Phasen 4–6): Aufbau des Power BI Warehouse Control Towers (DAX-KPIs & Engpassanalyse), Integration in Microsoft Fabric Lakehouse sowie KI/ML-Bestandsprognosen und Slotting-Optimierung.",
+            "Medallion-SQL-Pipeline in PostgreSQL (Abgeschlossen): Automatisierte Bronze-Validierung, Silver-Datenbereinigung und Gold-Star-Schema-Tabellen (dim_calendar, dim_customers, dim_products & Brandschutz-Analytik) über run_sql_pipeline.ps1.",
+            "Power BI Control Tower & Nächste Meilensteine (In Arbeit — Phase 4): Aufbau des interaktiven Power-BI-Semantikmodells, DAX-KPIs & Engpassanalyse im Dark-Theme, gefolgt von der Migration in Microsoft Fabric Lakehouse.",
           ],
           technologies: [
             "Python",

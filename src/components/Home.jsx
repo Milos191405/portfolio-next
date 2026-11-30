@@ -30,7 +30,7 @@ function Home({ lang = "en" }) {
       title: "Warehouse Control Tower • Heidelberg DC",
       badge: isDe ? "VALIDIERT" : "VALIDATED",
       badgeClass: "border-emerald-500/30 bg-emerald-500/10 text-emerald-400",
-      bgImage: "/projects/warehouse-bg.png", // zameni tačnim imenom fajla u public/projects/
+      bgImage: "/projects/warehouse/01-gold-star-schema.png",
       kpis: [
         {
           label: isDe ? "Datenvolumen" : "Data Volume",

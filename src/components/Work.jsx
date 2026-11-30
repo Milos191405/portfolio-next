@@ -7,11 +7,14 @@ import ProjectModal from "./ProjectModal";
 import { translations } from "../data/translations";
 
 import Bundesliga from "../assets/Work/Bundesliga.png";
-import Properties from "../assets/Work/Properties.png";
 
 // Map project IDs to an array of images for the modal gallery
 const PROJECT_GALLERIES = {
-  wct: [Properties.src],
+  wct: [
+    "/projects/warehouse/01-gold-star-schema.png",
+    "/projects/warehouse/02-silver-tables.png",
+    "/projects/warehouse/03-project-architecture.png",
+  ],
   atp: ["/projects/atp/01-atp.png", "/projects/atp/02-atp.png"],
   bundesliga: [
     "/projects/bundesliga/01-league-overview.png",
