@@ -108,7 +108,7 @@ export const translations = {
           ],
         },
         {
-          title: "Microsoft Fabric & Data Engineering",
+          title: "Fabric & Data Engineering",
           icon: "database",
           items: [
             "Microsoft Fabric",
@@ -364,7 +364,7 @@ export const translations = {
           ],
         },
         {
-          title: "Microsoft Fabric & Data Engineering",
+          title: "Fabric & Data Engineering",
           icon: "database",
           items: [
             "Microsoft Fabric",
