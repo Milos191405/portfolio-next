@@ -49,7 +49,7 @@ export const translations = {
       ctaProjects: "View My Projects",
       ctaContact: "Contact Me",
       location: "Based in Ketsch, Germany",
-      availability: "Open to Remote / Hybrid",
+      availability: "Open to On-site / Hybrid / Remote",
       quote: "“Data turns experience into insight.”",
       quoteSub: "End-to-End Analytics • Validation • BI Storytelling",
     },
@@ -243,8 +243,8 @@ export const translations = {
         "Open to full-time Data Analyst, Analytics Engineer, and Microsoft Fabric Data Engineer roles — as well as select BI & analytics consulting projects.",
       services: [
         {
-          title: "Full-Time Roles (Remote / Hybrid)",
-          desc: "Available for Data Analyst, Analytics Engineer, and Fabric Data Engineer positions across Germany (Remote or Rhein-Neckar Hybrid).",
+          title: "Full-Time Roles (On-site / Hybrid / Remote)",
+          desc: "Available for Data Analyst, Analytics Engineer, and Fabric Data Engineer positions across Germany (Remote or Rhein-Neckar On-site / Hybrid).",
           icon: "briefcase",
         },
         {
@@ -309,7 +309,7 @@ export const translations = {
       ctaProjects: "Projekte ansehen",
       ctaContact: "Kontakt aufnehmen",
       location: "Standort: Ketsch, Deutschland",
-      availability: "Offen für Remote / Hybrid",
+      availability: "Offen für Vor Ort / Hybrid / Remote",
       quote: "„Daten verwandeln Erfahrung in Erkenntnis.“",
       quoteSub: "End-to-End-Analytik • Datenvalidierung • BI Storytelling",
     },
@@ -503,8 +503,8 @@ export const translations = {
         "Offen für Festanstellungen als Data Analyst, Analytics Engineer und Microsoft Fabric Data Engineer sowie ausgewählte BI- & Analytics-Projekte.",
       services: [
         {
-          title: "Festanstellung (Remote / Hybrid)",
-          desc: "Verfügbar für Positionen als Data Analyst, Analytics Engineer und Fabric Data Engineer in Deutschland (Remote oder Rhein-Neckar Hybrid).",
+          title: "Festanstellung (Vor Ort / Hybrid / Remote)",
+          desc: "Verfügbar für Positionen als Data Analyst, Analytics Engineer und Fabric Data Engineer in Deutschland (Remote oder Rhein-Neckar Vor Ort / Hybrid).",
           icon: "briefcase",
         },
         {
