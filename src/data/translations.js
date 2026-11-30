@@ -22,6 +22,12 @@ export const translations = {
       certificationsTitle: "VERIFIED CREDENTIALS & CERTIFICATIONS",
       certifications: [
         {
+          code: "DP-700",
+          name: "Microsoft Certified: Fabric Data Engineer Associate (DP-700)",
+          status: "PASSED",
+          inProgress: false,
+        },
+        {
           code: "DP-600",
           name: "Microsoft Certified: Fabric Analytics Engineer Associate (DP-600)",
           status: "PASSED",
@@ -38,12 +44,6 @@ export const translations = {
           name: "SQL Data Analyst Associate (DataCamp)",
           status: "CERTIFIED",
           inProgress: false,
-        },
-        {
-          code: "DP-700",
-          name: "Microsoft Certified: Fabric Data Engineer Associate (DP-700)",
-          status: "IN PROGRESS",
-          inProgress: true,
         },
       ],
       ctaProjects: "View My Projects",
@@ -64,9 +64,9 @@ export const translations = {
       journeyTitle: "My Journey",
       journey: [
         {
-          role: "Next Step: Data Engineering (DP-700)",
-          period: "In Progress",
-          desc: "Expanding enterprise data engineering capabilities within Microsoft Fabric, Spark, and automated data pipelines.",
+          role: "Fabric Data Engineering (DP-700)",
+          period: "2026 • Certified (DP-700)",
+          desc: "Designing enterprise data engineering workflows in Microsoft Fabric, Lakehouse/Warehouse architecture, Spark, and automated data pipelines.",
           icon: "rocket",
         },
         {
@@ -283,6 +283,12 @@ export const translations = {
       certificationsTitle: "ZERTIFIZIERUNGEN & QUALIFIKATIONEN",
       certifications: [
         {
+          code: "DP-700",
+          name: "Microsoft Certified: Fabric Data Engineer Associate (DP-700)",
+          status: "BESTANDEN",
+          inProgress: false,
+        },
+        {
           code: "DP-600",
           name: "Microsoft Certified: Fabric Analytics Engineer Associate (DP-600)",
           status: "BESTANDEN",
@@ -299,12 +305,6 @@ export const translations = {
           name: "SQL Data Analyst Associate (DataCamp)",
           status: "ZERTIFIZIERT",
           inProgress: false,
-        },
-        {
-          code: "DP-700",
-          name: "Microsoft Certified: Fabric Data Engineer Associate (DP-700)",
-          status: "IN VORBEREITUNG",
-          inProgress: true,
         },
       ],
       ctaProjects: "Projekte ansehen",
@@ -325,9 +325,9 @@ export const translations = {
       journeyTitle: "Mein Werdegang",
       journey: [
         {
-          role: "Nächster Schritt: Data Engineering (DP-700)",
-          period: "In Vorbereitung",
-          desc: "Vertiefung im Bereich Enterprise Data Engineering mit Microsoft Fabric, Spark und automatisierten Datenpipelines.",
+          role: "Fabric Data Engineering (DP-700)",
+          period: "2026 • Zertifiziert (DP-700)",
+          desc: "Entwicklung von Enterprise-Data-Engineering-Lösungen mit Microsoft Fabric, Lakehouse/Warehouse-Architektur, Spark und automatisierten Datenpipelines.",
           icon: "rocket",
         },
         {

@@ -250,7 +250,11 @@ function Home({ lang = "en" }) {
                               rel="noopener noreferrer"
                               onClick={(e) => e.stopPropagation()}
                               title={
-                                lang === "de" ?
+                                certInfo.verifyUrl.includes("datacamp.com") ?
+                                  lang === "de" ?
+                                    "Auf DataCamp prüfen"
+                                  : "Verify on DataCamp"
+                                : lang === "de" ?
                                   "Auf Microsoft Learn prüfen"
                                 : "Verify on Microsoft Learn"
                               }

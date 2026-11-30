@@ -27,19 +27,24 @@ const CertificateModal = ({ activeCert, onClose, lang = "en" }) => {
 
   const isPdf = activeCert.href?.toLowerCase().endsWith(".pdf");
 
+  const isDataCamp = activeCert.verifyUrl?.includes("datacamp.com");
+
   const labels = {
     en: {
-      verify: "Verify on Microsoft",
+      verify: isDataCamp ? "Verify on DataCamp" : "Verify on Microsoft",
       openTab: "Open Full View",
       close: "Close",
     },
     de: {
-      verify: "Bei Microsoft verifizieren",
+      verify:
+        isDataCamp ?
+          "Bei DataCamp verifizieren"
+        : "Bei Microsoft verifizieren",
       openTab: "Vollbild öffnen",
       close: "Schließen",
     },
   }[lang] || {
-    verify: "Verify on Microsoft",
+    verify: isDataCamp ? "Verify on DataCamp" : "Verify on Microsoft",
     openTab: "Open Full View",
     close: "Close",
   };

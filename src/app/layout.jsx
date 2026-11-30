@@ -5,7 +5,7 @@ export const metadata = {
   metadataBase: new URL("https://milosmirkovic.dev"),
   title: "Milos Mirkovic | Data Analyst & Analytics Engineer",
   description:
-    "Portfolio of Milos Mirkovic — Data Analyst & Analytics Engineer (Power BI, SQL, Python, Microsoft Fabric) with a Frontend background in React & Next.js. Certified DP-600 & PL-300. Based in Ketsch, Germany — open to Remote / Hybrid roles.",
+    "Portfolio of Milos Mirkovic — Data Analyst & Analytics Engineer (Power BI, SQL, Python, Microsoft Fabric) with a Frontend background in React & Next.js. Certified DP-700, DP-600 & PL-300. Based in Ketsch, Germany — open to Remote / Hybrid roles.",
   authors: [{ name: "Milos Mirkovic" }],
   icons: {
     icon: "/MLogo2.png",
