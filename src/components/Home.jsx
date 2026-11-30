@@ -63,7 +63,7 @@ function Home({ lang = "en" }) {
       title: "ATP Tennis Season 2024 • Star Schema",
       badge: "POWER BI",
       badgeClass: "border-blue-500/30 bg-blue-500/10 text-blue-400",
-      bgImage: "/projects/atp-bg.png", // zameni tačnim imenom fajla u public/projects/
+      bgImage: "/projects/atp/01-atp.png",
       kpis: [
         {
           label: isDe ? "Matches" : "Matches Cleaned",
