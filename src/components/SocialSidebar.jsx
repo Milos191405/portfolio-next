@@ -117,7 +117,7 @@ function SocialSidebar({ lang = "en" }) {
                 onMouseLeave={scheduleCloseDropdown}
                 className="absolute bottom-0 left-full pl-2 z-50"
               >
-                <div className="flex flex-col gap-1.5 bg-[#112240] border border-slate-700 text-white p-2.5 rounded-xl shadow-2xl w-60 text-xs">
+                <div className="flex flex-col gap-1.5 bg-[#112240] border border-slate-700 text-white p-2.5 rounded-xl shadow-2xl w-max text-xs">
                   {certificates.map((item) => (
                     <button
                       type="button"
@@ -126,7 +126,7 @@ function SocialSidebar({ lang = "en" }) {
                         setActiveCert(item);
                         setIsDropdownOpen(false);
                       }}
-                      className="text-left px-2.5 py-1.5 rounded-lg hover:bg-blue-600/20 hover:text-blue-400 transition-colors cursor-pointer"
+                      className="text-left whitespace-nowrap px-2.5 py-1.5 rounded-lg hover:bg-blue-600/20 hover:text-blue-400 transition-colors cursor-pointer"
                     >
                       {item.label}
                     </button>
