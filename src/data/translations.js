@@ -167,7 +167,7 @@ export const translations = {
             "Medallion Architecture",
           ],
           link: "#",
-          github: "https://github.com/Milos191405",
+          github: "https://github.com/Milos191405/Warehouse-Control-Tower",
         },
         {
           id: "atp",
@@ -182,7 +182,7 @@ export const translations = {
           ],
           technologies: ["Python", "PostgreSQL", "Power BI", "DAX"],
           link: "#",
-          github: "https://github.com/Milos191405",
+          github: "https://github.com/Milos191405/Tennis-ATP",
         },
         {
           id: "bundesliga",
@@ -427,7 +427,7 @@ export const translations = {
             "Medallion-Architektur",
           ],
           link: "#",
-          github: "https://github.com/Milos191405",
+          github: "https://github.com/Milos191405/Warehouse-Control-Tower",
         },
         {
           id: "atp",
@@ -442,7 +442,7 @@ export const translations = {
           ],
           technologies: ["Python", "PostgreSQL", "Power BI", "DAX"],
           link: "#",
-          github: "https://github.com/Milos191405",
+          github: "https://github.com/Milos191405/Tennis-ATP",
         },
         {
           id: "bundesliga",
