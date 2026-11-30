@@ -25,3 +25,6 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+# Local-only CV files with photo (not pushed to GitHub)
+local-cv/
