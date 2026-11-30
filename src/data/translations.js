@@ -240,22 +240,21 @@ export const translations = {
     contact: {
       heading: "Let's Work Together",
       subtitle:
-        "Open to Data Analyst, Analytics Engineer, and remote evaluation roles — as well as select freelance consulting projects.",
+        "Open to full-time Data Analyst, Analytics Engineer, and Microsoft Fabric Data Engineer roles — as well as select BI & analytics consulting projects.",
       services: [
         {
-          title: "Data Analytics & BI Consulting",
-          desc: "End-to-end data cleaning, SQL/Fabric modeling, and interactive Power BI dashboards tailored for clear business decisions.",
-          icon: "chart",
-          mailSubject: "Data Analytics / BI Project Inquiry",
+          title: "Full-Time Roles (Remote / Hybrid)",
+          desc: "Available for Data Analyst, Analytics Engineer, and Fabric Data Engineer positions across Germany (Remote or Rhein-Neckar Hybrid).",
+          icon: "briefcase",
         },
         {
-          title: "Custom Web Development",
-          desc: "Modern, fast, and SEO-optimized websites or web applications built with React, Next.js, and Tailwind CSS.",
-          icon: "code",
-          mailSubject: "Web Development Project Inquiry",
+          title: "Data, BI & Analytics Consulting",
+          desc: "End-to-end data cleaning, SQL/Fabric modeling, Star Schemas, and interactive Power BI dashboards tailored for clear business decisions.",
+          icon: "chart",
         },
       ],
-      ctaButton: "Write Me",
+      ctaButton: "Send Email",
+      ctaLinkedin: "Connect on LinkedIn",
       footer: "Designed & built by Milos Mirkovic — 2026",
     },
   },
@@ -501,22 +500,21 @@ export const translations = {
     contact: {
       heading: "Zusammenarbeit",
       subtitle:
-        "Offen für Positionen im Bereich Data Analytics und Analytics Engineering sowie ausgewählte Freelance-Projekte.",
+        "Offen für Festanstellungen als Data Analyst, Analytics Engineer und Microsoft Fabric Data Engineer sowie ausgewählte BI- & Analytics-Projekte.",
       services: [
         {
-          title: "Datenanalyse & BI-Beratung",
-          desc: "Datenbereinigung, SQL/Fabric-Modellierung und interaktive Power BI Dashboards für fundierte Unternehmensentscheidungen.",
-          icon: "chart",
-          mailSubject: "Anfrage: Datenanalyse / BI-Projekt",
+          title: "Festanstellung (Remote / Hybrid)",
+          desc: "Verfügbar für Positionen als Data Analyst, Analytics Engineer und Fabric Data Engineer in Deutschland (Remote oder Rhein-Neckar Hybrid).",
+          icon: "briefcase",
         },
         {
-          title: "Individuelle Webentwicklung",
-          desc: "Moderne, schnelle und SEO-optimierte Websites oder Webanwendungen mit React, Next.js und Tailwind CSS.",
-          icon: "code",
-          mailSubject: "Anfrage: Webentwicklung",
+          title: "Datenanalyse & BI-Beratung",
+          desc: "Datenbereinigung, SQL/Fabric-Modellierung, Star-Schemas und interaktive Power BI Dashboards für fundierte Unternehmensentscheidungen.",
+          icon: "chart",
         },
       ],
-      ctaButton: "Nachricht senden",
+      ctaButton: "E-Mail senden",
+      ctaLinkedin: "Auf LinkedIn vernetzen",
       footer: "Entwickelt von Milos Mirkovic — 2026",
     },
   },

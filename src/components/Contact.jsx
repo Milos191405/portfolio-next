@@ -1,7 +1,7 @@
 "use client";
 
 import { useState, useRef, useEffect } from "react";
-import { FaChartBar, FaCode } from "react-icons/fa";
+import { FaBriefcase, FaChartBar } from "react-icons/fa";
 import { FiLinkedin, FiGithub, FiMail, FiAward } from "react-icons/fi";
 import FadeIn from "./FadeIn";
 import CertificateModal from "./CertificateModal.jsx";
@@ -84,40 +84,48 @@ function Contact({ lang = "en" }) {
         <div className="w-full max-w-[900px] grid grid-cols-1 md:grid-cols-2 gap-6 mb-10 text-left">
           {t.services.map((srv, idx) => (
             <FadeIn key={idx} delay={idx * 0.15}>
-              <a
-                href={`mailto:milos.mirkovic7@gmail.com?subject=${encodeURIComponent(
-                  srv.mailSubject,
-                )}`}
-                className="block h-full p-6 rounded-2xl bg-[#112240]/70 border border-slate-800 hover:border-blue-500/50 transition-all group shadow-xl"
-              >
+              <div className="h-full p-6 rounded-2xl bg-[#112240]/70 border border-slate-800 hover:border-blue-500/40 transition-colors shadow-xl">
                 <div className="flex items-center gap-3 mb-3">
                   <div className="w-10 h-10 rounded-lg bg-[#0a192f] border border-slate-700/80 flex items-center justify-center shrink-0">
-                    {srv.icon === "chart" ?
-                      <FaChartBar className="text-blue-400 text-lg" />
-                    : <FaCode className="text-indigo-400 text-lg" />}
+                    {srv.icon === "briefcase" ?
+                      <FaBriefcase className="text-emerald-400 text-lg" />
+                    : <FaChartBar className="text-blue-400 text-lg" />}
                   </div>
-                  <h3 className="font-bold text-base md:text-lg text-white group-hover:text-blue-400 transition-colors">
+                  <h3 className="font-bold text-base md:text-lg text-white">
                     {srv.title}
                   </h3>
                 </div>
                 <p className="text-xs md:text-sm text-gray-300 leading-relaxed">
                   {srv.desc}
                 </p>
-              </a>
+              </div>
             </FadeIn>
           ))}
         </div>
 
         <FadeIn delay={0.3}>
-          <a
-            href="mailto:milos.mirkovic7@gmail.com"
-            className="inline-flex items-center justify-center px-8 py-3.5 rounded-lg bg-blue-600 hover:bg-blue-500 text-white font-semibold shadow-lg shadow-blue-600/25 hover:shadow-blue-500/40 hover:-translate-y-0.5 transition-all duration-300"
-          >
-            {t.ctaButton}
-          </a>
+          <div className="flex flex-wrap items-center justify-center gap-3 sm:gap-4">
+            <a
+              href="mailto:milos.mirkovic7@gmail.com"
+              className="inline-flex items-center justify-center gap-2 px-7 py-3.5 rounded-lg bg-blue-600 hover:bg-blue-500 text-white text-sm sm:text-base font-semibold shadow-lg shadow-blue-600/25 hover:shadow-blue-500/40 hover:-translate-y-0.5 transition-all duration-300"
+            >
+              <FiMail className="text-base" />
+              <span>{t.ctaButton}</span>
+            </a>
+
+            <a
+              href="https://www.linkedin.com/in/milos-mirkovic-7976726b/"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center justify-center gap-2 px-7 py-3.5 rounded-lg border border-slate-700 bg-[#112240]/80 hover:border-blue-400 text-gray-200 hover:text-white text-sm sm:text-base font-semibold hover:-translate-y-0.5 transition-all duration-300"
+            >
+              <FiLinkedin className="text-base text-blue-400" />
+              <span>{t.ctaLinkedin}</span>
+            </a>
+          </div>
         </FadeIn>
 
-        <div className="flex flex-wrap justify-center items-center gap-2 mt-12">
+        <div className="flex lg:hidden flex-wrap justify-center items-center gap-2 mt-12">
           {socialLinks.map(({ href, label, icon }) => (
             <a
               key={label}
@@ -156,7 +164,7 @@ function Contact({ lang = "en" }) {
 
             {isDropdownOpen && (
               <div className="absolute bottom-full left-1/2 -translate-x-1/2 pb-2 z-50">
-                <div className="flex flex-col gap-1.5 bg-[#112240] border border-slate-700 text-white p-2.5 rounded-xl shadow-2xl w-56 text-left text-xs md:text-sm">
+                <div className="flex flex-col gap-1.5 bg-[#112240] border border-slate-700 text-white p-2.5 rounded-xl shadow-2xl w-max text-left text-xs md:text-sm">
                   {certificates.map((item) => (
                     <button
                       type="button"
@@ -165,7 +173,7 @@ function Contact({ lang = "en" }) {
                         setActiveCert(item);
                         setIsDropdownOpen(false);
                       }}
-                      className="text-left px-2.5 py-1.5 rounded-lg hover:bg-blue-600/20 hover:text-blue-400 transition-colors cursor-pointer"
+                      className="text-left whitespace-nowrap px-2.5 py-1.5 rounded-lg hover:bg-blue-600/20 hover:text-blue-400 transition-colors cursor-pointer"
                     >
                       {item.label}
                     </button>
