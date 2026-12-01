@@ -18,7 +18,7 @@ export const translations = {
       lastName: "Mirkovic",
       headline: "Power BI • SQL • Python • Microsoft Fabric",
       intro:
-        "I turn raw, complex data into validated models, relational Star Schemas, and actionable insights. Combining 3 years of remote frontend & software engineering and 20+ years of international coaching leadership with modern data analytics.",
+        "I build end-to-end data solutions — from Python-based data processing and SQL data modeling to Microsoft Fabric pipelines and interactive Power BI dashboards. I focus on data quality, reliable analytics, and actionable business insights.",
       certificationsTitle: "VERIFIED CREDENTIALS & CERTIFICATIONS",
       certifications: [
         {
@@ -56,10 +56,10 @@ export const translations = {
     about: {
       heading: "About Me",
       paragraphs: [
-        "I’m a Data Analyst and Analytics Engineer with a software development background, focused on turning raw, unstructured data into validated insights through SQL, Python, Power BI, and Microsoft Fabric.",
-        "Before specializing in data analytics, I worked remotely for three years (Jan 2022 – Oct 2024) as a Frontend Developer, giving me a practical understanding of databases, REST/GraphQL APIs, and how data-driven applications operate end-to-end.",
-        "My earlier 20-year career as a professional tennis player, head coach, and program director shaped my approach to problem-solving: disciplined, detail-oriented, and focused on objective performance evaluation.",
-        "I’m particularly interested in the intersection of data engineering and clear visual storytelling — ensuring high data quality first, then building intuitive dashboards that drive confident decisions.",
+        "I’m a Data Analyst and Analytics Engineer with a background in software development and hands-on experience in warehouse operations.",
+        "I combine SQL, Python, Power BI, and Microsoft Fabric to build reliable data pipelines, structured analytical models, and business-focused dashboards.",
+        "Previously, I worked for three years as a Frontend Developer, building web applications and integrating databases and APIs. Before that, I spent over 20 years in professional tennis as an athlete, head coach, club manager, and program director, developing a strong foundation in operations, event organization, performance analysis, and leadership.",
+        "I’m particularly interested in applying data engineering and analytics to real-world business challenges, especially in logistics, supply chain, and industrial environments.",
       ],
       journeyTitle: "My Journey",
       journey: [
@@ -70,9 +70,9 @@ export const translations = {
           icon: "rocket",
         },
         {
-          role: "Data Analyst & BI Developer",
+          role: "Data Analyst & Analytics Engineer",
           period: "2024 – Present • Certified (DP-600 & PL-300)",
-          desc: "Designing Star Schemas, Python data pipelines, and interactive Power BI dashboards with a strong focus on data quality.",
+          desc: "Building Star Schemas, Python ETL pipelines, and interactive Power BI dashboards — combining hands-on warehouse & logistics domain insight with strict data quality.",
           icon: "chart",
         },
         {
@@ -82,9 +82,9 @@ export const translations = {
           icon: "code",
         },
         {
-          role: "Professional Athlete, Coach & Program Director",
+          role: "Head Coach, Club Manager & Program Director",
           period: "2002 – 2022 • Serbia, China & Germany",
-          desc: "20+ years in high-performance tennis — coached 10+ national youth champions, led teams, and managed sports academies.",
+          desc: "Managed club operations, program & tournament organization, and coaching teams across international clubs, founded a private academy, and coached 10+ national youth champions.",
           icon: "trophy",
         },
       ],
@@ -137,30 +137,29 @@ export const translations = {
     work: {
       heading: "Featured Projects",
       subtitle:
-        "End-to-end data pipelines, SQL modeling, Power BI dashboards, and web applications.",
-      otherHeading: "Other Projects & Web Development",
+        "End-to-end data pipelines, SQL modeling, Power BI dashboards, and interactive analytics.",
+      otherHeading: "More Data & Analytics Projects",
       featuredProjects: [
         {
           id: "wct",
-          name: "Warehouse Control Tower (Heidelberg DC Simulation)",
-          statusBadge: "IN PROGRESS • PHASE 4 (POWER BI)",
+          name: "Warehouse Control Tower",
           shortDescription:
-            "End-to-end Medallion (Bronze/Silver/Gold) warehouse analytics simulation of a 3-hall distribution center in Heidelberg (24,180 storage locations, 37,500 ABB-referenced SKUs, and 200,000 annual shipments).",
+            "End-to-end data engineering and BI platform simulating a 3-hall German distribution center (110,000 orders, PostgreSQL Bronze/Silver/Gold Star Schema, and an 8-page Power BI Control Tower with live web showcase).",
           description: [
-            "Warehouse & Process Modeling (Completed): Modeled a realistic 3-hall distribution center with 24,180 storage positions (high racks, low pallet storage, vertical lifts) covering the full Order → Picking → Packing → Shipping flow.",
-            "Synthetic Data Engine in Python (Completed): Generated and validated 800K+ operational records scaled to 200,000 annual shipments (435K+ picking operations, 37,500 products based on public ABB master data dimensions & weights, 98.5% on-time delivery rate).",
-            "Medallion SQL Pipeline in PostgreSQL (Completed): Automated Bronze ingestion & validation, Silver data-cleaning transformations, and Gold Star Schema analytics tables (dim_calendar, dim_customers, dim_products & fire safety) via run_sql_pipeline.ps1.",
-            "Power BI Control Tower & Next Milestones (In Progress — Phase 4): Building the interactive Power BI semantic model, DAX KPIs & bottleneck analysis with a custom dark theme, followed by Microsoft Fabric Lakehouse migration.",
+            "Simulated 3 years of 3-hall warehouse operations in Python (24,180 storage locations, 37,500 ABB-referenced SKUs, 110,000 orders, and 261,053 capacity-validated picking tasks).",
+            "Engineered a PostgreSQL Medallion ETL pipeline (Bronze → Silver → Gold Star Schema with 4 dimensions & 5 fact tables), resolving 4,645 duplicates and 130K+ staging anomalies.",
+            "Built an 8-page Power BI Control Tower (PBIP/TMDL, 75+ DAX measures) featuring a live What-If Efficiency Simulator, single-order traceability, and an 86-device 2D Fire Safety digital twin.",
+            "Uncovered key SLA drivers (93.3% OTD vs. 94.0% target), proving Transportation (+22.7 h on late orders) is the primary bottleneck, and deployed an interactive Next.js executive showcase.",
           ],
           technologies: [
             "Python",
             "PostgreSQL",
-            "SQL",
             "Power BI",
-            "Microsoft Fabric",
-            "Medallion Architecture",
+            "DAX",
+            "Next.js",
+            "Star Schema",
           ],
-          link: "#",
+          link: "https://warehouse-control-tower-showcase.vercel.app/",
           github: "https://github.com/Milos191405/Warehouse-Control-Tower",
         },
         {
@@ -221,14 +220,6 @@ export const translations = {
           github:
             "https://github.com/Milos191405/Python-House-properties/blob/main/README.md",
         },
-        {
-          name: "Psiholog Smilja Igic",
-          shortDescription:
-            "Responsive psychologist website built with Next.js and optimized for SEO.",
-          technologies: ["Next.js", "Tailwind CSS", "JavaScript"],
-          link: "https://www.smiljaigicpsiholog.net/",
-          github: "https://github.com/Milos191405/psiholog_smilja_igic",
-        },
       ],
     },
     contact: {
@@ -272,7 +263,7 @@ export const translations = {
       lastName: "Mirkovic",
       headline: "Power BI • SQL • Python • Microsoft Fabric",
       intro:
-        "Ich verwandle komplexe Rohdaten in validierte Datenmodelle, relationale Star-Schemas und fundierte Erkenntnisse. Rund 3 Jahre Remote-Erfahrung in der Frontend- & Softwareentwicklung und 20+ Jahre internationale Führungserfahrung kombiniert mit moderner Datenanalyse.",
+        "Ich entwickle End-to-End-Datenlösungen — von der Datenverarbeitung in Python und SQL-Datenmodellierung bis hin zu Microsoft-Fabric-Pipelines und interaktiven Power BI Dashboards. Mein Fokus liegt auf hoher Datenqualität, verlässlicher Analytik und klaren Entscheidungsgrundlagen.",
       certificationsTitle: "ZERTIFIZIERUNGEN & QUALIFIKATIONEN",
       certifications: [
         {
@@ -310,10 +301,10 @@ export const translations = {
     about: {
       heading: "Über mich",
       paragraphs: [
-        "Ich bin Data Analyst und Analytics Engineer mit einem Hintergrund in der Softwareentwicklung und konzentriere mich darauf, unstrukturierte Rohdaten mithilfe von SQL, Python, Power BI und Microsoft Fabric in fundierte Erkenntnisse zu übersetzen.",
-        "Vor meiner Spezialisierung auf Datenanalyse arbeitete ich rund drei Jahre (Jan. 2022 – Okt. 2024) remote als Frontend-Entwickler. Dadurch besitze ich ein tiefes Verständnis für Datenbanken, REST/GraphQL-APIs und durchgängige datengetriebene Anwendungen.",
-        "Meine frühere 20-jährige Laufbahn als Leistungssportler, Cheftrainer und Programmdirektor hat meine Arbeitsweise geprägt: diszipliniert, detailorientiert und fokussiert auf objektive Leistungsbewertung.",
-        "Besonders fasziniert mich die Verbindung aus sauberem Data Engineering und klarem Data Storytelling — höchste Datenqualität als Basis für intuitive Dashboards und fundierte Entscheidungen.",
+        "Ich bin Data Analyst und Analytics Engineer mit einem Hintergrund in der Softwareentwicklung sowie praktischer Erfahrung im operativen Lager- und Logistikbetrieb.",
+        "Mit SQL, Python, Power BI und Microsoft Fabric entwickle ich zuverlässige Datenpipelines, strukturierte analytische Datenmodelle und geschäftsorientierte Dashboards.",
+        "Zuvor arbeitete ich drei Jahre als Frontend-Entwickler an Webanwendungen sowie Datenbank- und API-Integrationen. Davor war ich über 20 Jahre im professionellen Tennissport als Athlet, Cheftrainer, Vereinsmanager und Programmdirektor tätig, was mein Verständnis für Organisation, Leistungsanalyse, Disziplin und Führung geprägt hat.",
+        "Besonders begeistert mich der Einsatz von Data Engineering und Analytics für reale Herausforderungen in Logistik, Supply Chain und industriellen Umfeldern.",
       ],
       journeyTitle: "Mein Werdegang",
       journey: [
@@ -324,9 +315,9 @@ export const translations = {
           icon: "rocket",
         },
         {
-          role: "Data Analyst & BI Developer",
+          role: "Data Analyst & Analytics Engineer",
           period: "2024 – Heute • Zertifiziert (DP-600 & PL-300)",
-          desc: "Aufbau von Star-Schemas, Python-Datenpipelines und interaktiven Power BI Dashboards mit höchstem Anspruch an Datenqualität.",
+          desc: "Aufbau von Star-Schemas, Python-ETL-Pipelines und interaktiven Power BI Dashboards — verbunden mit praktischem Domänenwissen aus Lager und Logistik.",
           icon: "chart",
         },
         {
@@ -336,9 +327,9 @@ export const translations = {
           icon: "code",
         },
         {
-          role: "Leistungssportler, Cheftrainer & Programmdirektor",
+          role: "Cheftrainer, Vereinsmanager & Programmdirektor",
           period: "2002 – 2022 • Serbien, China & Deutschland",
-          desc: "Über 20 Jahre im Leistungstennis — über 10 nationale Jugendmeister trainiert, Teams geleitet und Tennisschulen aufgebaut.",
+          desc: "Verantwortung für Vereinsmanagement, Programm- und Turnierorganisation sowie Trainerteams im internationalen Umfeld, Aufbau einer eigenen Akademie und Förderung von über 10 nationalen Jugendmeistern.",
           icon: "trophy",
         },
       ],
@@ -391,30 +382,29 @@ export const translations = {
     work: {
       heading: "Ausgewählte Projekte",
       subtitle:
-        "End-to-End Datenpipelines, SQL-Modellierung, Power BI Dashboards und Webanwendungen.",
-      otherHeading: "Weitere Projekte & Webentwicklung",
+        "End-to-End Datenpipelines, SQL-Modellierung, Power BI Dashboards und interaktive Analysen.",
+      otherHeading: "Weitere Data- & Analytics-Projekte",
       featuredProjects: [
         {
           id: "wct",
-          name: "Warehouse Control Tower (Logistikzentrum Heidelberg)",
-          statusBadge: "IN ARBEIT • PHASE 4 (POWER BI)",
+          name: "Warehouse Control Tower",
           shortDescription:
-            "End-to-End Medallion-Lageranalyse (Bronze/Silver/Gold) eines 3-Hallen-Distributionszentrums in Heidelberg (24.180 Lagerplätze, 37.500 Artikel auf ABB-Stammdatenbasis und 200.000 Sendungen pro Jahr).",
+            "End-to-End Data-Engineering- und BI-Plattform für ein deutsches 3-Hallen-Distributionszentrum (110.000 Aufträge, PostgreSQL Bronze/Silver/Gold Star-Schema und 8-seitiger Power BI Control Tower inkl. Web-Showcase).",
           description: [
-            "Lager- & Prozessmodellierung (Abgeschlossen): Modellierung eines realistischen 3-Hallen-Logistikzentrums mit 24.180 Lagerplätzen (Hochregale, Palettenlager, Vertikallifte) entlang des gesamten Prozesses Order → Picking → Packing → Shipping.",
-            "Synthetischer Datengenerator in Python (Abgeschlossen): Generierung und Validierung von über 800.000 Betriebsdatensätzen skaliert auf 200.000 jährliche Sendungen (435.000+ Kommissionierungen, 37.500 Produkte auf Basis öffentlicher ABB-Artikelstammdaten, 98,5 % Liefertreue).",
-            "Medallion-SQL-Pipeline in PostgreSQL (Abgeschlossen): Automatisierte Bronze-Validierung, Silver-Datenbereinigung und Gold-Star-Schema-Tabellen (dim_calendar, dim_customers, dim_products & Brandschutz-Analytik) über run_sql_pipeline.ps1.",
-            "Power BI Control Tower & Nächste Meilensteine (In Arbeit — Phase 4): Aufbau des interaktiven Power-BI-Semantikmodells, DAX-KPIs & Engpassanalyse im Dark-Theme, gefolgt von der Migration in Microsoft Fabric Lakehouse.",
+            "Deterministische 3-Jahres-Lagersimulation in Python (24.180 Lagerplätze, 37.500 Artikel auf ABB-Basis, 110.000 Aufträge und 261.053 kapazitätsgeprüfte Kommissionierungen).",
+            "Aufbau einer PostgreSQL-Medallion-Pipeline (Bronze → Silver → Gold Star-Schema mit 4 Dimensionen & 5 Faktentabellen) inkl. Bereinigung von 4.645 Duplikaten und 130.000+ Datenqualitätsfehlern.",
+            "Entwicklung eines 8-seitigen Power BI Control Towers (PBIP/TMDL, 75+ DAX-Measures) mit What-If-Simulator, Auftrags-Traceability und interaktivem 2D-Brandschutz-Lageplan (86 Geräte).",
+            "Engpassanalyse über 7.391 verspätete Lieferungen (93,3 % Liefertreue vs. 94,0 % SLA-Ziel) identifiziert Transport (+22,7 Std.) als Haupttreiber — präsentiert als interaktiver Next.js-Showcase.",
           ],
           technologies: [
             "Python",
             "PostgreSQL",
-            "SQL",
             "Power BI",
-            "Microsoft Fabric",
-            "Medallion-Architektur",
+            "DAX",
+            "Next.js",
+            "Star-Schema",
           ],
-          link: "#",
+          link: "https://warehouse-control-tower-showcase.vercel.app/",
           github: "https://github.com/Milos191405/Warehouse-Control-Tower",
         },
         {
@@ -474,14 +464,6 @@ export const translations = {
           link: "#",
           github:
             "https://github.com/Milos191405/Python-House-properties/blob/main/README.md",
-        },
-        {
-          name: "Psiholog Smilja Igic",
-          shortDescription:
-            "Responsive Website für eine Psychologin mit Next.js und SEO-Optimierung.",
-          technologies: ["Next.js", "Tailwind CSS", "JavaScript"],
-          link: "https://www.smiljaigicpsiholog.net/",
-          github: "https://github.com/Milos191405/psiholog_smilja_igic",
         },
       ],
     },

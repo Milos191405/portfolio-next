@@ -11,9 +11,14 @@ import Bundesliga from "../assets/Work/Bundesliga.png";
 // Map project IDs to an array of images for the modal gallery
 const PROJECT_GALLERIES = {
   wct: [
-    "/projects/warehouse/01-gold-star-schema.png",
-    "/projects/warehouse/02-silver-tables.png",
-    "/projects/warehouse/03-project-architecture.png",
+    "/projects/warehouse/01-executive-overview.png",
+    "/projects/warehouse/02-demand-seasonality.png",
+    "/projects/warehouse/03-fulfillment-sla.png",
+    "/projects/warehouse/04-warehouse-floor.png",
+    "/projects/warehouse/05-inventory-products.png",
+    "/projects/warehouse/06-order-detail.png",
+    "/projects/warehouse/07-fire-safety.png",
+    "/projects/warehouse/08-delay-analysis.png",
   ],
   atp: ["/projects/atp/01-atp.png", "/projects/atp/02-atp.png"],
   bundesliga: [
@@ -160,7 +165,7 @@ const Work = ({ lang = "en" }) => {
             </h3>
           </FadeIn>
 
-          <div className="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-4 gap-4">
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
             {t.otherProjects.map((proj, idx) => (
               <FadeIn key={idx} delay={idx * 0.1}>
                 <div className="h-full rounded-xl bg-[#112240]/50 border border-slate-800 hover:border-blue-500/40 p-5 flex flex-col justify-between transition-colors">

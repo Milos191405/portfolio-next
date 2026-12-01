@@ -27,16 +27,16 @@ function Home({ lang = "en" }) {
   const showcases = [
     {
       tab: "Warehouse DC",
-      title: "Warehouse Control Tower • Heidelberg DC",
-      badge: isDe ? "VALIDIERT" : "VALIDATED",
+      title: "Warehouse Control Tower • 8-Page BI",
+      badge: "POWER BI",
       badgeClass: "border-emerald-500/30 bg-emerald-500/10 text-emerald-400",
-      bgImage: "/projects/warehouse/01-gold-star-schema.png",
+      bgImage: "/projects/warehouse/01-executive-overview.png",
       kpis: [
         {
-          label: isDe ? "Datenvolumen" : "Data Volume",
-          value: isDe ? "800K+ Zeilen" : "800K+ Rows",
+          label: isDe ? "Aufträge (3J)" : "Orders (3-Yr)",
+          value: isDe ? "110.000" : "110,000",
           valueClass: "text-white",
-          sub: isDe ? "200K Sendungen/J." : "200K Shipments/yr",
+          sub: isDe ? "261K Picks • 930K+ Zeilen" : "261K Picks • 930K+ Rows",
           subClass: "text-emerald-400",
         },
         {
@@ -47,14 +47,14 @@ function Home({ lang = "en" }) {
           subClass: "text-gray-400",
         },
         {
-          label: isDe ? "Termintreue" : "On-Time Delivery",
-          value: isDe ? "98,5 %" : "98.5%",
+          label: isDe ? "Liefertreue" : "On-Time Delivery",
+          value: isDe ? "93,3 %" : "93.3%",
           valueClass: "text-emerald-400",
-          sub: "Order → Shipping",
+          sub: isDe ? "Ziel: 94,0 % • 75+ DAX" : "Target: 94.0% • 75+ DAX",
           subClass: "text-blue-400",
         },
       ],
-      chartTitle: "Data Pipeline (Bronze → Silver → Gold)",
+      chartTitle: "Medallion Pipeline (Bronze → Silver → Gold)",
       chartStack: "Python • SQL • Power BI",
       bars: [45, 60, 52, 75, 68, 88, 98],
     },
