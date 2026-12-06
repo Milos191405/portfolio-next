@@ -144,12 +144,12 @@ export const translations = {
           id: "wct",
           name: "Warehouse Control Tower",
           shortDescription:
-            "End-to-end data engineering and BI platform simulating a 3-hall German distribution center (110,000 orders, PostgreSQL Bronze/Silver/Gold Star Schema, and a 9-page Power BI Control Tower with ABC slotting optimization & live web showcase).",
+            "End-to-end data engineering and BI platform simulating a 3-hall German distribution center (110,000 orders, PostgreSQL Bronze/Silver/Gold Star Schema, and a 10-page Power BI Control Tower with ABC slotting, ROI simulator & live web showcase).",
           description: [
             "Simulated 3 years of 3-hall warehouse operations in Python (24,180 storage locations, 37,500 ABB-referenced SKUs, 110,000 orders, and 261,053 capacity-validated picking tasks).",
             "Engineered a PostgreSQL Medallion ETL pipeline (Bronze → Silver → Gold Star Schema with 4 dimensions & 8 fact tables), resolving 4,645 duplicates and 130K+ staging anomalies.",
-            "Built a 9-page Power BI Control Tower (PBIP/TMDL, 90+ DAX measures) featuring a What-If Efficiency Simulator, single-order traceability, an 86-device 2D Fire Safety digital twin, and ABC Slotting & Cross-Hall Pick Optimization.",
-            "Proved Transportation (+22.7 h on late orders; 93.3% OTD vs. 94.0% target) is the primary SLA bottleneck and surfaced 27.81% cross-hall picks (2,719 misplaced fast-mover slots vs. 1,580 prime slots ready to reclaim) — published as a live Next.js showcase.",
+            "Built a 10-page Power BI Control Tower (PBIP/TMDL, 115+ DAX measures) featuring What-If SLA & ROI simulators, single-order traceability, an 86-device 2D Fire Safety digital twin, and ABC Slotting Optimization.",
+            "Proved Transportation (+22.7 h on late orders; 93.3% OTD) is the primary SLA bottleneck, surfaced 27.81% cross-hall picks (2,719 misplaced A-slots vs. 1,580 prime slots), and modeled ~816.6 h / €46.3K annual savings at 200K scale — live on Next.js.",
           ],
           technologies: [
             "Python",
@@ -389,12 +389,12 @@ export const translations = {
           id: "wct",
           name: "Warehouse Control Tower",
           shortDescription:
-            "End-to-End Data-Engineering- und BI-Plattform für ein deutsches 3-Hallen-Distributionszentrum (110.000 Aufträge, PostgreSQL Bronze/Silver/Gold Star-Schema und 9-seitiger Power BI Control Tower inkl. ABC-Slotting-Optimierung & Web-Showcase).",
+            "End-to-End Data-Engineering- und BI-Plattform für ein deutsches 3-Hallen-Distributionszentrum (110.000 Aufträge, PostgreSQL Bronze/Silver/Gold Star-Schema und 10-seitiger Power BI Control Tower inkl. ABC-Slotting, ROI-Simulator & Web-Showcase).",
           description: [
             "Deterministische 3-Jahres-Lagersimulation in Python (24.180 Lagerplätze, 37.500 Artikel auf ABB-Basis, 110.000 Aufträge und 261.053 kapazitätsgeprüfte Kommissionierungen).",
             "Aufbau einer PostgreSQL-Medallion-Pipeline (Bronze → Silver → Gold Star-Schema mit 4 Dimensionen & 8 Faktentabellen) inkl. Bereinigung von 4.645 Duplikaten und 130.000+ Datenqualitätsfehlern.",
-            "Entwicklung eines 9-seitigen Power BI Control Towers (PBIP/TMDL, 90+ DAX-Measures) mit What-If-Simulator, Auftrags-Traceability, 2D-Brandschutz-Lageplan (86 Geräte) sowie ABC-Slotting- & Cross-Hall-Optimierung.",
-            "Engpassanalyse (93,3 % Liefertreue vs. 94,0 % SLA-Ziel) identifiziert Transport (+22,7 Std.) als Haupttreiber und deckt 27,81 % hallenübergreifende Picks auf (2.719 fehlplatzierte A-Slots vs. 1.580 freisetzbare Prime-Slots) — präsentiert als Next.js-Showcase.",
+            "Entwicklung eines 10-seitigen Power BI Control Towers (PBIP/TMDL, 115+ DAX-Measures) mit What-If-SLA- & ROI-Simulatoren, Auftrags-Traceability, 2D-Brandschutz-Lageplan (86 Geräte) sowie ABC-Slotting-Optimierung.",
+            "Engpassanalyse (93,3 % Liefertreue) identifiziert Transport (+22,7 Std.) als Haupttreiber, deckt 27,81 % hallenübergreifende Picks auf und modelliert ~816,6 Std. / ~46,3 T€ Einsparpotenzial p. a. (200K-Skala) — live als Next.js-Showcase.",
           ],
           technologies: [
             "Python",

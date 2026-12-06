@@ -20,6 +20,7 @@ const PROJECT_GALLERIES = {
     "/projects/warehouse/07-fire-safety.png",
     "/projects/warehouse/08-delay-analysis.png",
     "/projects/warehouse/09-slotting-optimization.png",
+    "/projects/warehouse/10-business-impact-roi.png",
   ],
   atp: ["/projects/atp/01-atp.png", "/projects/atp/02-atp.png"],
   bundesliga: [
