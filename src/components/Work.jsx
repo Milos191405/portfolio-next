@@ -22,6 +22,15 @@ const PROJECT_GALLERIES = {
     "/projects/warehouse/09-slotting-optimization.png",
     "/projects/warehouse/10-business-impact-roi.png",
   ],
+  traffic: [
+    "/projects/traffic-accidents/01-accidents-by-year-location.png",
+    "/projects/traffic-accidents/02-monthly-average-accidents.png",
+    "/projects/traffic-accidents/03-severity-by-location.png",
+    "/projects/traffic-accidents/04-accident-types-by-year.png",
+    "/projects/traffic-accidents/05-injury-vs-material-damage.png",
+    "/projects/traffic-accidents/06-seasonal-average-accidents.png",
+    "/projects/traffic-accidents/07-quarterly-average-accidents.png",
+  ],
   atp: ["/projects/atp/01-atp.png", "/projects/atp/02-atp.png"],
   bundesliga: [
     "/projects/bundesliga/01-league-overview.png",
@@ -64,7 +73,7 @@ const Work = ({ lang = "en" }) => {
         </FadeIn>
 
         {/* FEATURED PROJECTS GRID */}
-        <div className="grid grid-cols-1 xl:grid-cols-3 gap-6 w-full">
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-6 w-full">
           {t.featuredProjects.map((project, index) => {
             const gallery = PROJECT_GALLERIES[project.id] || [Bundesliga.src];
             const thumb = gallery[0];
@@ -75,7 +84,7 @@ const Work = ({ lang = "en" }) => {
                   onClick={() => openProjectModal(project)}
                   className="group rounded-2xl bg-[#112240]/75 border border-slate-800 hover:border-blue-500/50 shadow-xl overflow-hidden h-full flex flex-col transition-all cursor-pointer hover:-translate-y-1"
                 >
-                  <div className="overflow-hidden h-[200px] border-b border-slate-800 relative bg-[#0a192f]">
+                  <div className="overflow-hidden aspect-video border-b border-slate-800 relative bg-[#0a192f]">
                     <img
                       src={thumb}
                       alt={project.name}
@@ -167,7 +176,7 @@ const Work = ({ lang = "en" }) => {
             </h3>
           </FadeIn>
 
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
             {t.otherProjects.map((proj, idx) => (
               <FadeIn key={idx} delay={idx * 0.1}>
                 <div className="h-full rounded-xl bg-[#112240]/50 border border-slate-800 hover:border-blue-500/40 p-5 flex flex-col justify-between transition-colors">

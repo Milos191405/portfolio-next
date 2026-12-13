@@ -163,6 +163,29 @@ export const translations = {
           github: "https://github.com/Milos191405/Warehouse-Control-Tower",
         },
         {
+          id: "traffic",
+          name: "Traffic Accidents Germany (2011–2025)",
+          shortDescription:
+            "Reproducible Python ETL pipeline and 15-year EDA on 37.2M official Destatis road traffic accidents (COVID-19 recovery, road-type injury severity & calendar-normalized seasonality). 2026 time-series ML forecasting planned once full-year actuals are released.",
+          description: [
+            "Processed 15 complete years of official Destatis GENESIS data (table 46241-0002; 37.2M police-recorded accidents across Urban, Non-urban & Highway roads).",
+            "Engineered a reproducible Python ETL pipeline (prepare_data.py) with automated cross-checks across accident categories and road locations (max diff = 0).",
+            "Identified post-COVID stabilization (~2.51M/year in 2023–2025 vs. 2.69M peak in 2019) and proved non-urban roads carry the highest injury rate (14.5% vs. 11.2% urban).",
+            "Calendar-day normalization revealed November (7,317/day) as peak daily risk and January (6,225/day) below February; staged 2026 actuals separately so upcoming time-series ML forecasting can be validated against a full 2026 holdout year.",
+          ],
+          technologies: [
+            "Python",
+            "Pandas",
+            "NumPy",
+            "Matplotlib",
+            "ETL",
+            "EDA",
+          ],
+          link: "#",
+          github:
+            "https://github.com/Milos191405/Accidents-in-Germany-recorded-by-the-police-2011---2024",
+        },
+        {
           id: "atp",
           name: "ATP Tennis Season 2024",
           shortDescription:
@@ -194,14 +217,6 @@ export const translations = {
         },
       ],
       otherProjects: [
-        {
-          name: "Traffic Accident Analysis (Germany)",
-          shortDescription:
-            "Exploratory data analysis and Prophet time-series forecasting on German transport datasets (Destatis).",
-          technologies: ["Python", "Pandas", "Prophet ML", "EDA"],
-          link: "#",
-          github: "https://github.com/Milos191405",
-        },
         {
           name: "Job Market SQL Analysis",
           shortDescription:
@@ -408,6 +423,29 @@ export const translations = {
           github: "https://github.com/Milos191405/Warehouse-Control-Tower",
         },
         {
+          id: "traffic",
+          name: "Verkehrsunfälle Deutschland (2011–2025)",
+          shortDescription:
+            "Reproduzierbare Python-ETL-Pipeline und 15-jährige EDA auf 37,2 Mio. offiziellen Destatis-Unfalldaten (COVID-19-Effekte, Verletzungsanteile nach Ortslage & kalendernormalisierte Saisonalität). Zeitreihen-ML-Prognose für 2026 geplant, sobald vollständige Jahresdaten vorliegen.",
+          description: [
+            "15 vollständige Jahre offizieller Destatis-GENESIS-Daten verarbeitet (Tabelle 46241-0002; 37,2 Mio. polizeilich erfasste Unfälle innerorts, außerorts & auf Autobahnen).",
+            "Reproduzierbare Python-ETL-Pipeline (prepare_data.py) mit automatisierten Integritätsprüfungen über alle Unfallkategorien und Ortslagen (max diff = 0).",
+            "Post-COVID-Stabilisierung (~2,51 Mio./Jahr in 2023–2025 nach 2,69 Mio.-Hoch 2019) sowie höchster Personenschaden-Anteil außerorts (14,5 % vs. 11,2 % innerorts) nachgewiesen.",
+            "Kalendertag-Normalisierung zeigt November (7.317/Tag) als Spitzenmonat und Januar (6.225/Tag) unter Februar; 2026-Daten separat vorbereitet, um die kommende Zeitreihen-ML-Prognose gegen ein vollständiges 2026-Holdout-Jahr zu validieren.",
+          ],
+          technologies: [
+            "Python",
+            "Pandas",
+            "NumPy",
+            "Matplotlib",
+            "ETL",
+            "EDA",
+          ],
+          link: "#",
+          github:
+            "https://github.com/Milos191405/Accidents-in-Germany-recorded-by-the-police-2011---2024",
+        },
+        {
           id: "atp",
           name: "ATP Tennis Season 2024",
           shortDescription:
@@ -439,14 +477,6 @@ export const translations = {
         },
       ],
       otherProjects: [
-        {
-          name: "Verkehrsunfallanalyse Deutschland",
-          shortDescription:
-            "Explorative Datenanalyse und Prophet-Zeitreihenprognose auf Basis von Destatis-Daten.",
-          technologies: ["Python", "Pandas", "Prophet ML", "EDA"],
-          link: "#",
-          github: "https://github.com/Milos191405",
-        },
         {
           name: "Job Market SQL Analysis",
           shortDescription:
