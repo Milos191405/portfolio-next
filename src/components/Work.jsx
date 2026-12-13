@@ -183,58 +183,60 @@ const Work = ({ lang = "en" }) => {
           </FadeIn>
 
           <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-            {t.otherProjects.map((proj, idx) => (
-              <FadeIn key={idx} delay={idx * 0.1}>
-                <div className="h-full rounded-xl bg-[#112240]/50 border border-slate-800 hover:border-blue-500/40 p-5 flex flex-col justify-between transition-colors">
-                  <div>
-                    <div className="flex items-start justify-between gap-2">
-                      <h4 className="font-bold text-base text-white">
-                        {proj.name}
-                      </h4>
-                      <div className="flex items-center gap-2.5 shrink-0 text-gray-400">
-                        {proj.link && proj.link !== "#" && (
-                          <a
-                            href={proj.link}
-                            target="_blank"
-                            rel="noopener noreferrer"
-                            className="hover:text-blue-400 transition"
-                            aria-label="Live Project"
+            {t.otherProjects.map((proj, idx) => {
+              const cardUrl =
+                proj.github || (proj.link && proj.link !== "#" ? proj.link : null);
+              const CardWrapper = cardUrl ? "a" : "div";
+              const wrapperProps =
+                cardUrl ?
+                  {
+                    href: cardUrl,
+                    target: "_blank",
+                    rel: "noopener noreferrer",
+                  }
+                : {};
+
+              return (
+                <FadeIn key={idx} delay={idx * 0.1}>
+                  <CardWrapper
+                    {...wrapperProps}
+                    className="group h-full rounded-xl bg-[#112240]/50 border border-slate-800 hover:border-blue-500/50 p-5 flex flex-col justify-between transition-all hover:-translate-y-0.5 cursor-pointer"
+                  >
+                    <div>
+                      <div className="flex items-start justify-between gap-2">
+                        <h4 className="font-bold text-base text-white group-hover:text-blue-400 transition-colors">
+                          {proj.name}
+                        </h4>
+                        {cardUrl && (
+                          <span
+                            className="flex items-center gap-2 shrink-0 text-gray-400 group-hover:text-blue-400 transition-colors"
+                            aria-hidden="true"
                           >
-                            <FaExternalLinkAlt size={13} />
-                          </a>
-                        )}
-                        {proj.github && (
-                          <a
-                            href={proj.github}
-                            target="_blank"
-                            rel="noopener noreferrer"
-                            className="hover:text-blue-400 transition"
-                            aria-label="GitHub Repository"
-                          >
-                            <FaGithub size={15} />
-                          </a>
+                            <FaGithub size={16} />
+                            <FaExternalLinkAlt size={11} />
+                          </span>
                         )}
                       </div>
+
+                      <p className="text-xs text-gray-300 mt-2 leading-relaxed">
+                        {proj.shortDescription}
+                      </p>
                     </div>
 
-                    <p className="text-xs text-gray-300 mt-2 leading-relaxed">
-                      {proj.shortDescription}
-                    </p>
-                  </div>
-
-                  <div className="flex flex-wrap gap-1.5 mt-4 pt-3 border-t border-slate-800/70">
-                    {proj.technologies.map((tech, tIdx) => (
-                      <span
-                        key={tIdx}
-                        className="px-2 py-0.5 rounded bg-[#0a192f] text-[10px] font-medium text-blue-300"
-                      >
-                        {tech}
-                      </span>
-                    ))}
-                  </div>
-                </div>
-              </FadeIn>
-            ))}
+                    <div className="flex flex-wrap gap-1.5 mt-4 pt-3 border-t border-slate-800/70">
+                      {proj.technologies.map((tech, tIdx) => (
+                        <span
+                          key={tIdx}
+                          className="px-2 py-0.5 rounded bg-[#0a192f] text-[10px] font-medium text-blue-300"
+                        >
+                          {tech}
+                        </span>
+                      ))}
+                    </div>
+                  </CardWrapper>
+                </FadeIn>
+              );
+            })}
           </div>
         </div>
       </div>

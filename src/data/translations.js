@@ -220,7 +220,7 @@ export const translations = {
         {
           name: "Job Market SQL Analysis",
           shortDescription:
-            "SQL analysis of 700k+ job postings to uncover salary and skill trends.",
+            "SQL analysis of 700k+ data job postings using joins, CTEs, and aggregations to identify top-paying roles, in-demand skills, and optimal skill combinations for Data Analysts.",
           technologies: ["SQL", "Data Analysis"],
           link: "#",
           github:
@@ -229,7 +229,7 @@ export const translations = {
         {
           name: "House Sales Analysis",
           shortDescription:
-            "EDA on King County housing data using Python, Pandas, and Seaborn.",
+            "Exploratory data analysis of King County housing sales in Python (Pandas, Matplotlib, Seaborn) examining price distributions, location effects, and key property features.",
           technologies: ["Python", "Pandas", "Matplotlib"],
           link: "#",
           github:
@@ -480,7 +480,7 @@ export const translations = {
         {
           name: "Job Market SQL Analysis",
           shortDescription:
-            "SQL-Analyse von über 700.000 Stellenanzeigen zu Gehalts- und Skill-Trends.",
+            "SQL-Analyse von über 700.000 Data-Stellenanzeigen mit Joins, CTEs und Aggregationen zu bestbezahlten Rollen, gefragten Skills und optimalen Skill-Kombinationen für Data Analysts.",
           technologies: ["SQL", "Data Analysis"],
           link: "#",
           github:
@@ -489,7 +489,7 @@ export const translations = {
         {
           name: "House Sales Analysis",
           shortDescription:
-            "EDA des Immobilienmarkts in King County mit Python, Pandas und Seaborn.",
+            "Explorative Datenanalyse von Immobilienverkäufen in King County mit Python (Pandas, Matplotlib, Seaborn) zu Preisverteilungen, Lageeffekten und wichtigen Objektmerkmalen.",
           technologies: ["Python", "Pandas", "Matplotlib"],
           link: "#",
           github:
