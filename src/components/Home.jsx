@@ -27,7 +27,7 @@ function Home({ lang = "en" }) {
   const showcases = [
     {
       tab: "Warehouse DC",
-      title: "Warehouse Control Tower • 8-Page BI",
+      title: "Warehouse Control Tower • 10-Page BI",
       badge: "POWER BI",
       badgeClass: "border-emerald-500/30 bg-emerald-500/10 text-emerald-400",
       bgImage: "/projects/warehouse/01-executive-overview.png",
@@ -36,7 +36,7 @@ function Home({ lang = "en" }) {
           label: isDe ? "Aufträge (3J)" : "Orders (3-Yr)",
           value: isDe ? "110.000" : "110,000",
           valueClass: "text-white",
-          sub: isDe ? "261K Picks • 930K+ Zeilen" : "261K Picks • 930K+ Rows",
+          sub: isDe ? "261K Picks" : "261K Picks",
           subClass: "text-emerald-400",
         },
         {
@@ -50,7 +50,7 @@ function Home({ lang = "en" }) {
           label: isDe ? "Liefertreue" : "On-Time Delivery",
           value: isDe ? "93,3 %" : "93.3%",
           valueClass: "text-emerald-400",
-          sub: isDe ? "Ziel: 94,0 % • 75+ DAX" : "Target: 94.0% • 75+ DAX",
+          sub: isDe ? "Ziel 94% • 115+ DAX" : "SLA 94% • 115+ DAX",
           subClass: "text-blue-400",
         },
       ],
@@ -59,10 +59,49 @@ function Home({ lang = "en" }) {
       bars: [45, 60, 52, 75, 68, 88, 98],
     },
     {
+      tab: "Traffic DE",
+      title:
+        isDe ?
+          "Verkehrsunfälle DE • 2011–2025"
+        : "Traffic Accidents DE • 2011–2025",
+      badge: "DESTATIS",
+      badgeClass: "border-blue-500/30 bg-blue-500/10 text-blue-400",
+      bgImage: "/projects/traffic-accidents/01-accidents-by-year-location.png",
+      kpis: [
+        {
+          label: isDe ? "Unfälle (15J)" : "Accidents (15Y)",
+          value: isDe ? "37,2 Mio." : "37.2M",
+          valueClass: "text-white",
+          sub: isDe ? "180 Monate • ETL" : "180 Months • ETL",
+          subClass: "text-emerald-400",
+        },
+        {
+          label: isDe ? "Außerorts-Verl." : "Non-Urban Injury",
+          value: isDe ? "14,5 %" : "14.5%",
+          valueClass: "text-blue-400",
+          sub: isDe ? "vs. 11,2 % Innerorts" : "vs. 11.2% Urban",
+          subClass: "text-gray-400",
+        },
+        {
+          label: isDe ? "Tageshoch (Nov)" : "Daily Peak (Nov)",
+          value: isDe ? "7.317" : "7,317",
+          valueClass: "text-emerald-400",
+          sub: isDe ? "Unfälle / Tag" : "Accidents / Day",
+          subClass: "text-blue-400",
+        },
+      ],
+      chartTitle:
+        isDe ?
+          "Unfalltrend 2019–2025 (Post-COVID)"
+        : "Accident Trend 2019–2025 (Post-COVID)",
+      chartStack: "Python • Pandas • ETL",
+      bars: [98, 62, 68, 76, 84, 83, 84],
+    },
+    {
       tab: "ATP 2024",
       title: "ATP Tennis Season 2024 • Star Schema",
       badge: "POWER BI",
-      badgeClass: "border-blue-500/30 bg-blue-500/10 text-blue-400",
+      badgeClass: "border-emerald-500/30 bg-emerald-500/10 text-emerald-400",
       bgImage: "/projects/atp/01-atp.png",
       kpis: [
         {
@@ -93,42 +132,6 @@ function Home({ lang = "en" }) {
         : "Surface Win Rate & Clutch Index",
       chartStack: "Python • PostgreSQL • DAX",
       bars: [52, 68, 58, 80, 74, 90, 96],
-    },
-    {
-      tab: "Bundesliga",
-      title: "Bundesliga 2023/24 • Team Benchmark",
-      badge: "Z-SCORE",
-      badgeClass: "border-emerald-500/30 bg-emerald-500/10 text-emerald-400",
-      bgImage: "/projects/bundesliga/03-home-vs-away.png",
-      kpis: [
-        {
-          label: isDe ? "Saisonspiele" : "Season Matches",
-          value: "306",
-          valueClass: "text-white",
-          sub: isDe ? "18 Vereine" : "18 Clubs Analyzed",
-          subClass: "text-emerald-400",
-        },
-        {
-          label: isDe ? "Statistik" : "Statistics",
-          value: "Z-Scores",
-          valueClass: "text-blue-400",
-          sub: "Shots, Goals & xG",
-          subClass: "text-gray-400",
-        },
-        {
-          label: "Benchmark",
-          value: "+2.4 σ",
-          valueClass: "text-emerald-400",
-          sub: "Leverkusen Unbeaten",
-          subClass: "text-blue-400",
-        },
-      ],
-      chartTitle:
-        isDe ?
-          "Team-Effizienz vs. Ligadurchschnitt"
-        : "Club Efficiency vs. League Average",
-      chartStack: "SQL • Python • Power BI",
-      bars: [42, 55, 48, 64, 70, 84, 95],
     },
   ];
 
