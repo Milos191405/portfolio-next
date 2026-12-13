@@ -187,18 +187,18 @@ export const translations = {
         },
         {
           id: "atp",
-          name: "ATP Tennis Season 2024",
+          name: "ATP Big 3 Era Analytics (1998–2024)",
           shortDescription:
-            "Python data cleaning pipeline, PostgreSQL Star Schema, and a 3-page Power BI report analyzing player dominance, clutch performance, and surface win rates across the 2024 ATP tour.",
+            "27-season ATP data pipeline transforming 81,831 raw matches into a PostgreSQL Star Schema (142,894 player-match rows) and a 5-page dark-mode Power BI PBIP report on Djokovic, Nadal, and Federer.",
           description: [
-            "Cleaned and validated 2,695+ ATP 2024 matches in Python, handling retirements, walkovers, and missing match durations.",
-            "Designed a relational Star Schema in PostgreSQL with dedicated Head-to-Head views.",
-            "Built custom tennis KPIs in DAX: Dominance Ratio, Clutch Index, and win rates by surface.",
-            "Created a 3-page Power BI report covering Season Overview, Player Profiles, and Head-to-Head comparisons.",
+            "Cleaned and unified 27 ATP Tour seasons (1998–2024) in Python, turning 81,831 raw matches into 71,447 validated matches across 1,722 players and 1,792 tournaments.",
+            "Built the atp_big_3 PostgreSQL Star Schema (142,894 player-match fact rows) with normalized player keys, a match-level Head-to-Head view, and window-function analytics.",
+            "Created a 5-page dark-mode Power BI PBIP report (Season Overview, Player Performance, Head to Head, Big 3 Era, and Big 3 Stats) with synced season slicers and custom DAX KPIs.",
+            "Tracked all 145 completed Big 3 H2H classics (Djokovic–Nadal 31–26, Djokovic–Federer 27–21, Nadal–Federer 24–16), Grand Slam race trajectories, and surface win rates.",
           ],
-          technologies: ["Python", "PostgreSQL", "Power BI", "DAX"],
+          technologies: ["Python", "PostgreSQL", "Power BI", "DAX", "Star Schema"],
           link: "#",
-          github: "https://github.com/Milos191405/Tennis-ATP",
+          github: "https://github.com/Milos191405/atp-big3-era-analytics",
         },
         {
           id: "bundesliga",
@@ -447,18 +447,18 @@ export const translations = {
         },
         {
           id: "atp",
-          name: "ATP Tennis Season 2024",
+          name: "ATP Big 3 Era Analytics (1998–2024)",
           shortDescription:
-            "Datenbereinigung in Python, PostgreSQL Star-Schema und ein 3-seitiger Power BI Bericht zu Spielerdominanz, Clutch-Leistung und Siegquoten nach Belag in der ATP-Saison 2024.",
+            "Datenpipeline über 27 ATP-Saisons (81.831 Roh-Matches) mit PostgreSQL Star-Schema (142.894 Spieler-Match-Zeilen) und einem 5-seitigen Dark-Mode Power BI PBIP Bericht zu Djokovic, Nadal und Federer.",
           description: [
-            "Über 2.695 ATP-Matches 2024 in Python bereinigt und geprüft (inkl. Aufgaben, Walkovers und fehlender Spielzeiten).",
-            "Relationales Star-Schema in PostgreSQL mit eigenen Head-to-Head-Views aufgebaut.",
-            "Eigene Tennis-KPIs in DAX umgesetzt: Dominance Ratio, Clutch Index und Belag-Siegquoten.",
-            "3-seitigen Power BI Bericht für Saisonübersicht, Spielerprofile und direkte Vergleiche erstellt.",
+            "27 ATP-Saisons (1998–2024) in Python bereinigt und vereinheitlicht: 71.447 validierte Matches aus 81.831 Rohdaten über 1.722 Spieler und 1.792 Turnierausgaben.",
+            "PostgreSQL Star-Schema (atp_big_3, 142.894 Fakt-Zeilen) mit normalisierten Spielerschlüsseln, Head-to-Head-View und analytischen SQL-Window-Functions aufgebaut.",
+            "5-seitigen Dark-Mode Power BI PBIP Bericht erstellt (Season Overview, Player Performance, Head to Head, Big 3 Era, Big 3 Stats) inkl. synchronisierter Slicer und eigener DAX-KPIs.",
+            "Alle 145 abgeschlossenen Big-3-Duelle (Djokovic–Nadal 31–26, Djokovic–Federer 27–21, Nadal–Federer 24–16), das Grand-Slam-Rennen und Belag-Siegquoten ausgewertet.",
           ],
-          technologies: ["Python", "PostgreSQL", "Power BI", "DAX"],
+          technologies: ["Python", "PostgreSQL", "Power BI", "DAX", "Star-Schema"],
           link: "#",
-          github: "https://github.com/Milos191405/Tennis-ATP",
+          github: "https://github.com/Milos191405/atp-big3-era-analytics",
         },
         {
           id: "bundesliga",

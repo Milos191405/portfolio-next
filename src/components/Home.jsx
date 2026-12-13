@@ -98,40 +98,40 @@ function Home({ lang = "en" }) {
       bars: [98, 62, 68, 76, 84, 83, 84],
     },
     {
-      tab: "ATP 2024",
-      title: "ATP Tennis Season 2024 • Star Schema",
+      tab: "ATP Big 3",
+      title: "ATP Big 3 Era (1998–2024) • 5-Page BI",
       badge: "POWER BI",
       badgeClass: "border-emerald-500/30 bg-emerald-500/10 text-emerald-400",
-      bgImage: "/projects/atp/01-atp.png",
+      bgImage: "/projects/atp/01-big3-era.jpg",
       kpis: [
         {
-          label: isDe ? "Matches" : "Matches Cleaned",
-          value: isDe ? "2.695+" : "2,695+",
+          label: isDe ? "Matches (27J)" : "Matches (27Y)",
+          value: isDe ? "71.447" : "71,447",
           valueClass: "text-white",
-          sub: "Python QA Pipeline",
+          sub: isDe ? "142,8K Fact-Zeilen" : "142.8K Fact Rows",
           subClass: "text-emerald-400",
         },
         {
-          label: isDe ? "Datenmodell" : "Data Model",
-          value: "PostgreSQL",
+          label: isDe ? "Big 3 H2H" : "Big 3 H2H",
+          value: "145",
           valueClass: "text-blue-400",
-          sub: "H2H & Surface Views",
+          sub: "PostgreSQL Star Schema",
           subClass: "text-gray-400",
         },
         {
           label: "Dashboard",
-          value: isDe ? "3 Seiten" : "3 Pages",
+          value: isDe ? "5 Seiten" : "5 Pages",
           valueClass: "text-emerald-400",
-          sub: "Dominance & Clutch",
+          sub: "PBIP • Custom DAX",
           subClass: "text-blue-400",
         },
       ],
       chartTitle:
         isDe ?
-          "Siegquote & Clutch-Index Modellierung"
-        : "Surface Win Rate & Clutch Index",
-      chartStack: "Python • PostgreSQL • DAX",
-      bars: [52, 68, 58, 80, 74, 90, 96],
+          "Big 3 Grand-Slam-Rennen & Siegquoten (1998–2024)"
+        : "Big 3 Grand Slam Race & Win Rates (1998–2024)",
+      chartStack: "Python • PostgreSQL • Power BI",
+      bars: [48, 62, 74, 82, 88, 94, 98],
     },
   ];
 

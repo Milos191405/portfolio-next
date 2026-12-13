@@ -31,7 +31,13 @@ const PROJECT_GALLERIES = {
     "/projects/traffic-accidents/06-seasonal-average-accidents.png",
     "/projects/traffic-accidents/07-quarterly-average-accidents.png",
   ],
-  atp: ["/projects/atp/01-atp.png", "/projects/atp/02-atp.png"],
+  atp: [
+    "/projects/atp/01-big3-era.jpg",
+    "/projects/atp/02-big3-stats.jpg",
+    "/projects/atp/03-head-to-head.jpg",
+    "/projects/atp/04-player-performance.png",
+    "/projects/atp/05-season-overview.png",
+  ],
   bundesliga: [
     "/projects/bundesliga/01-league-overview.png",
     "/projects/bundesliga/02-offensive-performance.png",
