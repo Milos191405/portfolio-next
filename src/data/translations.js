@@ -18,7 +18,7 @@ export const translations = {
       lastName: "Mirkovic",
       headline: "Power BI • SQL • Python • Microsoft Fabric",
       intro:
-        "I work with SQL, Python, Power BI, and Microsoft Fabric to turn messy operational data into clean models and dashboards people actually use. With a background in web development and real warehouse operations, I care most about data accuracy and practical business value.",
+        "I use SQL, Python, Power BI, and Microsoft Fabric to turn messy operational data into models and reports teams actually rely on. Having worked in both web development and warehouse operations, I focus on data accuracy and practical usefulness.",
       certificationsTitle: "VERIFIED CREDENTIALS & CERTIFICATIONS",
       certifications: [
         {
@@ -50,29 +50,29 @@ export const translations = {
       ctaContact: "Contact Me",
       location: "Based in Ketsch, Germany",
       availability: "Open to On-site / Hybrid / Remote",
-      quote: "“Good decisions start with data you can trust.”",
+      quote: '"Good decisions start with data you can trust."',
       quoteSub: "Data Modeling • Quality Checks • Power BI",
     },
     about: {
       heading: "About Me",
       paragraphs: [
-        "I’m a Data Analyst and Analytics Engineer with a background in software development and hands-on experience in warehouse operations.",
-        "Day to day, I use SQL, Python, Power BI, and Microsoft Fabric to build clean data pipelines, structured Star Schemas, and reports that teams can rely on.",
-        "Before moving into data, I worked for three years as a Frontend Developer building React and Next.js applications with PostgreSQL and REST APIs. Earlier in my career, I spent over 20 years in professional tennis as a player, head coach, club manager, and program director, which taught me how to lead teams, organize operations, and measure performance under pressure.",
-        "I enjoy working on real operational problems, especially in logistics, supply chain, manufacturing, and energy.",
+        "I'm a Data Analyst and Analytics Engineer with a background in software development and hands-on warehouse work.",
+        "Most days I work in SQL, Python, Power BI, and Microsoft Fabric, building Star Schemas and reports that hold up in daily use.",
+        "Before moving into data, I spent three years as a Frontend Developer building React and Next.js apps backed by PostgreSQL and REST APIs. Earlier in my career, I worked for over 20 years in professional tennis as a player, head coach, and club manager. Running clubs and coaching players taught me how to organize people and track performance closely.",
+        "I like working on concrete operational problems, especially in logistics, manufacturing, and energy.",
       ],
       journeyTitle: "My Journey",
       journey: [
         {
           role: "Fabric Data Engineering (DP-700)",
           period: "2026 • Certified (DP-700)",
-          desc: "Building data engineering workflows in Microsoft Fabric with Lakehouse and Warehouse architectures, PySpark, Delta Lake, and automated pipelines.",
+          desc: "Building Lakehouse and Warehouse pipelines in Microsoft Fabric with PySpark and Delta Lake.",
           icon: "rocket",
         },
         {
           role: "Data Analyst & Analytics Engineer",
           period: "2024 – Present • Certified (DP-600 & PL-300)",
-          desc: "Designing Star Schemas, Python ETL scripts, and Power BI dashboards, combining practical warehouse experience with strict data validation.",
+          desc: "Building Star Schemas, Python ETL scripts, and Power BI reports, backed by hands-on warehouse experience and automated data checks.",
           icon: "chart",
         },
         {
@@ -92,7 +92,7 @@ export const translations = {
     skills: {
       heading: "Skills & Tech Stack",
       subtitle:
-        "The tools I use daily to clean data, build relational models, and ship clear BI reports.",
+        "Tools I use daily for data cleaning, modeling, and BI reporting.",
       categories: [
         {
           title: "Data Analytics & BI",
@@ -166,12 +166,12 @@ export const translations = {
           id: "traffic",
           name: "Traffic Accidents Germany (2011–2025)",
           shortDescription:
-            "Python ETL pipeline and 15-year analysis of 37.2M official Destatis road accidents, tracking post-COVID trends, injury rates by road type, and daily seasonality. 2026 time-series ML forecasting is planned once full-year data is out.",
+            "Python ETL pipeline and 15-year analysis of 37.2M official Destatis road accidents, covering post-COVID trends, injury rates by road type, and daily seasonality. Time-series ML forecasting for 2026 is planned once full-year numbers are published.",
           description: [
             "Processed 15 complete years of official Destatis GENESIS data (table 46241-0002): 37.2M police-recorded accidents across urban, non-urban, and highway roads.",
             "Built a reproducible Python ETL script (prepare_data.py) with automated cross-checks across accident categories and road locations (max diff = 0).",
             "Showed post-COVID stabilization (~2.51M/year in 2023–2025 vs. 2.69M peak in 2019) and found that non-urban roads carry the highest injury rate (14.5% vs. 11.2% urban).",
-            "Adjusted monthly totals by calendar days, revealing November (7,317/day) as the highest-risk month and January (6,225/day) below February. Staged 2026 actuals separately as a clean holdout year for upcoming ML forecasting.",
+            "Adjusted monthly totals by calendar days: November (7,317/day) had the highest daily accident rate, while January (6,225/day) fell below February. Staged 2026 actuals separately as a holdout year for future ML forecasting.",
           ],
           technologies: [
             "Python",
@@ -189,12 +189,12 @@ export const translations = {
           id: "atp",
           name: "ATP Big 3 Era Analytics (1998–2024)",
           shortDescription:
-            "27-season ATP data pipeline transforming 81,831 raw matches into a PostgreSQL Star Schema (142,894 player-match rows) and a 5-page dark-mode Power BI PBIP report on Djokovic, Nadal, and Federer.",
+            "27-season ATP data pipeline that turns 81,831 raw matches into a PostgreSQL Star Schema (142,894 player-match rows) and a 5-page dark-mode Power BI PBIP report on Djokovic, Nadal, and Federer.",
           description: [
-            "Cleaned and unified 27 ATP Tour seasons (1998–2024) in Python, turning 81,831 raw matches into 71,447 validated matches across 1,722 players and 1,792 tournaments.",
-            "Built the atp_big_3 PostgreSQL Star Schema (142,894 player-match fact rows) with normalized player keys, a match-level Head-to-Head view, and window-function analytics.",
-            "Created a 5-page dark-mode Power BI PBIP report (Season Overview, Player Performance, Head to Head, Big 3 Era, and Big 3 Stats) with synced season slicers and custom DAX KPIs.",
-            "Tracked all 145 completed Big 3 H2H classics (Djokovic–Nadal 31–26, Djokovic–Federer 27–21, Nadal–Federer 24–16), Grand Slam race trajectories, and surface win rates.",
+            "Cleaned and unified 27 ATP Tour seasons (1998–2024) in Python, reducing 81,831 raw matches to 71,447 validated matches across 1,722 players and 1,792 tournaments.",
+            "Built the atp_big_3 PostgreSQL Star Schema (142,894 player-match fact rows) with normalized player keys, a Head-to-Head view, and SQL window functions.",
+            "Built a 5-page dark-mode Power BI PBIP report (Season Overview, Player Performance, Head to Head, Big 3 Era, Big 3 Stats) with synced season slicers and custom DAX KPIs.",
+            "Analyzed all 145 completed Big 3 H2H matches (Djokovic–Nadal 31–26, Djokovic–Federer 27–21, Nadal–Federer 24–16) along with the Grand Slam race and surface win rates.",
           ],
           technologies: ["Python", "PostgreSQL", "Power BI", "DAX", "Star Schema"],
           link: "#",
@@ -204,12 +204,12 @@ export const translations = {
           id: "bundesliga",
           name: "Bundesliga 2023/24 Performance Analysis",
           shortDescription:
-            "SQL, Python, and Power BI analysis of all 306 Bundesliga matches and 18 clubs, looking at team efficiency, home-vs-away form, and what drove Bayer Leverkusen's unbeaten title run.",
+            "SQL, Python, and Power BI analysis of all 306 Bundesliga matches and 18 clubs, focusing on team efficiency and Bayer Leverkusen's unbeaten title season.",
           description: [
             "Analyzed all 306 matches and 18 clubs using SQL and Python (Pandas, Seaborn).",
             "Compared team efficiency with Z-scores and correlation matrices across physical and match metrics.",
-            "Built a 6-page Power BI report covering offense, defense, and home-vs-away consistency.",
-            "Broke down the key statistical factors behind Bayer Leverkusen's unbeaten title season.",
+            "Built a 6-page Power BI report on offense, defense, and home-vs-away form.",
+            "Broke down the main statistical drivers behind Bayer Leverkusen's unbeaten season.",
           ],
           technologies: ["SQL", "Python", "Power BI", "DAX"],
           link: "#",
@@ -220,7 +220,7 @@ export const translations = {
         {
           name: "Job Market SQL Analysis",
           shortDescription:
-            "SQL analysis of 700k+ data job postings using joins, CTEs, and aggregations to identify top-paying roles, in-demand skills, and optimal skill combinations for Data Analysts.",
+            "SQL queries over 700k+ data job postings using joins and CTEs to compare salary ranges and the most requested skills for Data Analysts.",
           technologies: ["SQL", "Data Analysis"],
           link: "#",
           github:
@@ -229,7 +229,7 @@ export const translations = {
         {
           name: "House Sales Analysis",
           shortDescription:
-            "Exploratory data analysis of King County housing sales in Python (Pandas, Matplotlib, Seaborn) examining price distributions, location effects, and key property features.",
+            "Python EDA of King County house sales (Pandas, Matplotlib, Seaborn) looking at how location and property size affect sale prices.",
           technologies: ["Python", "Pandas", "Matplotlib"],
           link: "#",
           github:
@@ -317,16 +317,16 @@ export const translations = {
       heading: "Über mich",
       paragraphs: [
         "Ich bin Data Analyst und Analytics Engineer mit Erfahrung in der Softwareentwicklung und im operativen Lagerbetrieb.",
-        "Im Alltag arbeite ich mit SQL, Python, Power BI und Microsoft Fabric, um saubere Datenpipelines, verständliche Star-Schemas und verlässliche Berichte aufzubauen.",
-        "Vor meinem Wechsel in den Datenbereich habe ich drei Jahre als Frontend-Entwickler an React- und Next.js-Anwendungen mit PostgreSQL und APIs gearbeitet. Davor war ich über 20 Jahre im professionellen Tennissport als Spieler, Cheftrainer, Vereinsmanager und Programmdirektor aktiv. Aus dieser Zeit bringe ich viel Erfahrung in Organisation, Teamführung und Leistungsanalyse mit.",
-        "Am liebsten arbeite ich an konkreten operativen Fragestellungen, vor allem in Logistik, Supply Chain, Industrie und Energie.",
+        "Im Alltag arbeite ich mit SQL, Python, Power BI und Microsoft Fabric und baue Star-Schemas sowie Berichte, die im Tagesgeschäft bestehen.",
+        "Vor meinem Wechsel in den Datenbereich habe ich drei Jahre als Frontend-Entwickler an React- und Next.js-Anwendungen mit PostgreSQL und APIs gearbeitet. Davor war ich über 20 Jahre im professionellen Tennissport als Spieler, Cheftrainer und Vereinsmanager aktiv. Diese Zeit hat mir viel Praxis in Organisation und Leistungsanalyse mitgegeben.",
+        "Am liebsten arbeite ich an konkreten operativen Fragestellungen, vor allem in Logistik, Industrie und Energie.",
       ],
       journeyTitle: "Mein Werdegang",
       journey: [
         {
           role: "Fabric Data Engineering (DP-700)",
           period: "2026 • Zertifiziert (DP-700)",
-          desc: "Aufbau von Data-Engineering-Workflows in Microsoft Fabric mit Lakehouse- und Warehouse-Architekturen, PySpark, Delta Lake und automatisierten Pipelines.",
+          desc: "Aufbau von Lakehouse- und Warehouse-Pipelines in Microsoft Fabric mit PySpark und Delta Lake.",
           icon: "rocket",
         },
         {
@@ -480,7 +480,7 @@ export const translations = {
         {
           name: "Job Market SQL Analysis",
           shortDescription:
-            "SQL-Analyse von über 700.000 Data-Stellenanzeigen mit Joins, CTEs und Aggregationen zu bestbezahlten Rollen, gefragten Skills und optimalen Skill-Kombinationen für Data Analysts.",
+            "SQL-Abfragen auf über 700.000 Data-Stellenanzeigen mit Joins und CTEs zum Vergleich von Gehältern und den meistgefragten Skills für Data Analysts.",
           technologies: ["SQL", "Data Analysis"],
           link: "#",
           github:
@@ -489,7 +489,7 @@ export const translations = {
         {
           name: "House Sales Analysis",
           shortDescription:
-            "Explorative Datenanalyse von Immobilienverkäufen in King County mit Python (Pandas, Matplotlib, Seaborn) zu Preisverteilungen, Lageeffekten und wichtigen Objektmerkmalen.",
+            "Python-EDA von Immobilienverkäufen in King County (Pandas, Matplotlib, Seaborn) zum Einfluss von Lage und Wohnfläche auf die Verkaufspreise.",
           technologies: ["Python", "Pandas", "Matplotlib"],
           link: "#",
           github:

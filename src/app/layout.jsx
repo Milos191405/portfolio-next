@@ -5,7 +5,7 @@ export const metadata = {
   metadataBase: new URL("https://milosmirkovic.dev"),
   title: "Milos Mirkovic | Data Analyst & Analytics Engineer",
   description:
-    "Portfolio of Milos Mirkovic — Data Analyst & Analytics Engineer (Power BI, SQL, Python, Microsoft Fabric) with a Frontend background in React & Next.js. Certified DP-700, DP-600 & PL-300. Based in Ketsch, Germany — open to On-site / Hybrid / Remote roles.",
+    "Portfolio of Milos Mirkovic, Data Analyst and Analytics Engineer (Power BI, SQL, Python, Microsoft Fabric) with a frontend background in React and Next.js. Certified DP-700, DP-600, and PL-300. Based in Ketsch, Germany; open to on-site, hybrid, and remote roles.",
   authors: [{ name: "Milos Mirkovic" }],
   icons: {
     icon: "/MLogo2.png",
@@ -15,7 +15,7 @@ export const metadata = {
     url: "https://milosmirkovic.dev/",
     title: "Milos Mirkovic | Data Analyst & Analytics Engineer",
     description:
-      "End-to-end data analytics projects, Power BI dashboards, SQL data modeling, Microsoft Fabric solutions, and React/Next.js web development.",
+      "Data analytics projects, Power BI dashboards, SQL data modeling, Microsoft Fabric pipelines, and React/Next.js web apps.",
     images: [
       {
         url: "/og-image.png",
@@ -29,7 +29,7 @@ export const metadata = {
     card: "summary_large_image",
     title: "Milos Mirkovic | Data Analyst & Analytics Engineer",
     description:
-      "End-to-end data analytics projects, Power BI dashboards, SQL data modeling, Microsoft Fabric solutions, and React/Next.js web development.",
+      "Data analytics projects, Power BI dashboards, SQL data modeling, Microsoft Fabric pipelines, and React/Next.js web apps.",
     images: ["/og-image.png"],
   },
 };
