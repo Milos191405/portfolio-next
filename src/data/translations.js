@@ -77,7 +77,7 @@ export const translations = {
         {
           role: "Frontend Developer (Remote)",
           period: "Jan 2022 – Oct 2024 • Kontera SOFT",
-          desc: "Built responsive React & Next.js web applications, integrated PostgreSQL/MongoDB databases, and improved performance (+25% Lighthouse).",
+          desc: "Built React & Next.js web applications integrated with PostgreSQL/MongoDB and REST/GraphQL APIs, using TypeScript schemas and interactive reporting views for reliable data validation.",
           icon: "code",
         },
         {
@@ -336,7 +336,7 @@ export const translations = {
         {
           role: "Frontend-Entwickler (Remote)",
           period: "Jan. 2022 – Okt. 2024 • Kontera SOFT",
-          desc: "Entwicklung responsiver React- & Next.js-Webanwendungen, Anbindung an PostgreSQL/MongoDB und Performance-Optimierung (+25 % Lighthouse).",
+          desc: "Entwicklung von React- & Next.js-Webanwendungen mit PostgreSQL/MongoDB und REST-/GraphQL-APIs sowie TypeScript-Datenschemas und Reporting-Ansichten für zuverlässige Datenvalidierung.",
           icon: "code",
         },
         {
