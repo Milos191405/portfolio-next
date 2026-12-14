@@ -56,10 +56,9 @@ export const translations = {
     about: {
       heading: "About Me",
       paragraphs: [
-        "I'm a Data Analyst and Analytics Engineer with a background in software development and hands-on warehouse work.",
-        "Most days I work in SQL, Python, Power BI, and Microsoft Fabric, building Star Schemas and reports that hold up in daily use.",
-        "Before moving into data, I spent three years as a Frontend Developer building React and Next.js apps backed by PostgreSQL and REST APIs. Earlier in my career, I worked for over 20 years in professional tennis as a player, head coach, and club manager. Running clubs and coaching players taught me how to organize people and track performance closely.",
-        "I like working on concrete operational problems, especially in logistics, manufacturing, and energy.",
+        "My path into data wasn't typical. Before focusing on analytics and data engineering, I spent three years as a Frontend Developer building React and Next.js apps backed by PostgreSQL and REST APIs.",
+        "Earlier in my career, I worked for over 20 years in professional tennis as a player, head coach, and club manager. Running clubs and coaching players taught me how to organize people and track performance closely.",
+        "Combining that background with hands-on warehouse experience, I focus on clean Star Schemas and Power BI reports that hold up in daily operations, especially in logistics, manufacturing, and energy.",
       ],
       journeyTitle: "My Journey",
       journey: [
@@ -166,7 +165,7 @@ export const translations = {
           id: "traffic",
           name: "Traffic Accidents Germany (2011–2025)",
           shortDescription:
-            "Python ETL pipeline and 15-year analysis of 37.2M official Destatis road accidents, covering post-COVID trends, injury rates by road type, and daily seasonality. Time-series ML forecasting for 2026 is planned once full-year numbers are published.",
+            "Python ETL pipeline and 15-year analysis of 37.2M official Destatis road accidents, covering post-COVID trends, injury rates by road type, and daily seasonality. Time-series ML forecasting for 2026 is planned once Destatis publishes the full-year dataset.",
           description: [
             "Processed 15 complete years of official Destatis GENESIS data (table 46241-0002): 37.2M police-recorded accidents across urban, non-urban, and highway roads.",
             "Built a reproducible Python ETL script (prepare_data.py) with automated cross-checks across accident categories and road locations (max diff = 0).",
@@ -316,10 +315,9 @@ export const translations = {
     about: {
       heading: "Über mich",
       paragraphs: [
-        "Ich bin Data Analyst und Analytics Engineer mit Erfahrung in der Softwareentwicklung und im operativen Lagerbetrieb.",
-        "Im Alltag arbeite ich mit SQL, Python, Power BI und Microsoft Fabric und baue Star-Schemas sowie Berichte, die im Tagesgeschäft bestehen.",
-        "Vor meinem Wechsel in den Datenbereich habe ich drei Jahre als Frontend-Entwickler an React- und Next.js-Anwendungen mit PostgreSQL und APIs gearbeitet. Davor war ich über 20 Jahre im professionellen Tennissport als Spieler, Cheftrainer und Vereinsmanager aktiv. Diese Zeit hat mir viel Praxis in Organisation und Leistungsanalyse mitgegeben.",
-        "Am liebsten arbeite ich an konkreten operativen Fragestellungen, vor allem in Logistik, Industrie und Energie.",
+        "Mein Weg in den Datenbereich war nicht klassisch. Bevor ich mich auf Analytics und Data Engineering spezialisiert habe, habe ich drei Jahre als Frontend-Entwickler an React- und Next.js-Anwendungen mit PostgreSQL und APIs gearbeitet.",
+        "Davor war ich über 20 Jahre im professionellen Tennissport als Spieler, Cheftrainer und Vereinsmanager aktiv. Diese Zeit hat mir viel Praxis in Organisation und Leistungsanalyse mitgegeben.",
+        "In Kombination mit meiner praktischen Erfahrung im Lagerbetrieb lege ich heute Wert auf saubere Star-Schemas und Power-BI-Berichte, die im operativen Alltag wirklich helfen, vor allem in Logistik, Industrie und Energie.",
       ],
       journeyTitle: "Mein Werdegang",
       journey: [
@@ -426,7 +424,7 @@ export const translations = {
           id: "traffic",
           name: "Verkehrsunfälle Deutschland (2011–2025)",
           shortDescription:
-            "Python-ETL-Pipeline und 15-Jahres-Analyse von 37,2 Mio. offiziellen Destatis-Unfalldaten zu Post-COVID-Trends, Verletzungsanteilen nach Ortslage und Saisonalität. Zeitreihen-ML-Prognose für 2026 folgt, sobald die Jahresdaten komplett sind.",
+            "Python-ETL-Pipeline und 15-Jahres-Analyse von 37,2 Mio. offiziellen Destatis-Unfalldaten zu Post-COVID-Trends, Verletzungsanteilen nach Ortslage und Saisonalität. Zeitreihen-ML-Prognose für 2026 folgt, sobald Destatis den vollständigen Jahresdatensatz veröffentlicht.",
           description: [
             "15 vollständige Jahre offizieller Destatis-GENESIS-Daten verarbeitet (Tabelle 46241-0002): 37,2 Mio. polizeilich erfasste Unfälle innerorts, außerorts und auf Autobahnen.",
             "Reproduzierbares Python-ETL-Skript (prepare_data.py) mit automatischen Gegenprüfungen über alle Unfallkategorien und Ortslagen (max diff = 0).",
