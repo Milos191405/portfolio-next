@@ -226,10 +226,10 @@ export const translations = {
             "https://github.com/Milos191405/SQL-Job-Analyse/blob/main/README.md",
         },
         {
-          name: "House Sales Analysis",
+          name: "King County House Sales Analysis",
           shortDescription:
-            "Python EDA of King County house sales (Pandas, Matplotlib, Seaborn) looking at how location and property size affect sale prices.",
-          technologies: ["Python", "Pandas", "Matplotlib"],
+            "EDA and statistical testing (Mann-Whitney U) on 21.6k King County home sales, quantifying waterfront and renovation premiums across 70 ZIP codes.",
+          technologies: ["Python", "Pandas", "SciPy", "Matplotlib", "Folium"],
           link: "#",
           github:
             "https://github.com/Milos191405/Python-House-properties/blob/main/README.md",
@@ -485,10 +485,10 @@ export const translations = {
             "https://github.com/Milos191405/SQL-Job-Analyse/blob/main/README.md",
         },
         {
-          name: "House Sales Analysis",
+          name: "King County Immobilienanalyse",
           shortDescription:
-            "Python-EDA von Immobilienverkäufen in King County (Pandas, Matplotlib, Seaborn) zum Einfluss von Lage und Wohnfläche auf die Verkaufspreise.",
-          technologies: ["Python", "Pandas", "Matplotlib"],
+            "EDA und statistische Tests (Mann-Whitney-U) auf 21.600 Immobilienverkäufen in King County zu Wasserlage-, Renovierungs- und Lageprämien über 70 PLZ-Gebiete.",
+          technologies: ["Python", "Pandas", "SciPy", "Matplotlib", "Folium"],
           link: "#",
           github:
             "https://github.com/Milos191405/Python-House-properties/blob/main/README.md",
